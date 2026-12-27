@@ -1,0 +1,4111 @@
+[
+  {
+    "id": "TO11.1",
+    "title": "Foundational Study on a Planar Tensegrity Mechanism with Tunable Stiffness for the Surface Humanoid Body",
+    "authors": [
+      "Kazuma Shimomura",
+      "shota miyake",
+      "Kazuki Abe",
+      "Masahiro Watanabe",
+      "Kenjiro Tadakuma"
+    ],
+    "affiliations": [
+      "Osaka University",
+      "Waseda University"
+    ],
+    "session": "Oral 1",
+    "code": "TO11",
+    "date": "2026-12-08",
+    "time": "10:30–10:40",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to11_01",
+    "keywords": [
+      "Mechanism Design",
+      "Robot Safety",
+      "Tendon/Wire Mechanism"
+    ]
+  },
+  {
+    "id": "TO11.2",
+    "title": "FORGE: Feasible Online Reduced-Order Reference Generation and Whole-Body Execution for Agile Humanoid Locomotion",
+    "authors": [
+      "Adrian Ghansah",
+      "Yujin An",
+      "Jeeseop Kim",
+      "Soon-Jo Chung"
+    ],
+    "affiliations": [
+      "California Institute of Technology",
+      "The University of Texas at El Paso",
+      "Caltech"
+    ],
+    "session": "Oral 1",
+    "code": "TO11",
+    "date": "2026-12-08",
+    "time": "10:40–10:50",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to11_02",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Humanoid Robot Systems",
+      "Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TO11.3",
+    "title": "Human-Centered Stability Augmentation Control: Preliminary Validations on a Hip Exoskeleton under Leaning and Slip Perturbations",
+    "authors": [
+      "Miao Yu",
+      "Walker Bailey",
+      "Nikhila Radha Krishnan",
+      "Ge Lv"
+    ],
+    "affiliations": [
+      "Clemson University"
+    ],
+    "session": "Oral 1",
+    "code": "TO11",
+    "date": "2026-12-08",
+    "time": "10:50–11:00",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to11_03",
+    "keywords": [
+      "Prosthetics and Exoskeletons",
+      "Wearable Robotics",
+      "Medical Robots and Systems"
+    ]
+  },
+  {
+    "id": "TO11.4",
+    "title": "Reactive Humanoid Multi-Contact Using Learned Stability Models",
+    "authors": [
+      "Stephen McCrory",
+      "Beomyeong Park",
+      "Nicholas Kitchel",
+      "Nehar Poddar",
+      "Robert J. Griffin"
+    ],
+    "affiliations": [
+      "Atom Computing",
+      "IHMC (Florida Institute for Human and Machine Cognition)",
+      "Institute for Human & Machine Cognition",
+      "IHMC, UWF",
+      "Institute for Human and Machine Cognition (IHMC)"
+    ],
+    "session": "Oral 1",
+    "code": "TO11",
+    "date": "2026-12-08",
+    "time": "11:00–11:10",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to11_04",
+    "keywords": [
+      "Reactive and Sensor-Based Planning",
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Motion Control"
+    ]
+  },
+  {
+    "id": "TO11.5",
+    "title": "Robust and Optimized Aggressive Standing-Up Maneuvers for Humanoid Robots across Diverse Terrains",
+    "authors": [
+      "Chuong Nguyen",
+      "Quang Huy Dao",
+      "Loc Pham",
+      "Van-Truong Nguyen",
+      "Quan Nguyen"
+    ],
+    "affiliations": [
+      "Vinmotion",
+      "Vinmotion, University of Girona",
+      "VinUniversity",
+      "University of Southern California"
+    ],
+    "session": "Oral 1",
+    "code": "TO11",
+    "date": "2026-12-08",
+    "time": "11:10–11:20",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to11_05",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Legged Robots",
+      "Multi-Contact Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TO11.6",
+    "title": "ResMimic: From General Motion Tracking to Humanoid Whole-Body Loco-Manipulation Via Residual Learning",
+    "authors": [
+      "Siheng Zhao",
+      "Yanjie Ze",
+      "YUE WANG",
+      "Karen Liu",
+      "Pieter Abbeel",
+      "Guanya Shi",
+      "Yan Duan"
+    ],
+    "affiliations": [
+      "University Pf Southern California",
+      "Stanford University",
+      "USC",
+      "UC Berkeley",
+      "Carnegie Mellon University",
+      "Amazon"
+    ],
+    "session": "Oral 1",
+    "code": "TO11",
+    "date": "2026-12-08",
+    "time": "11:20–11:30",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to11_06",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "Reinforcement Learning",
+      "Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TI12.1",
+    "title": "A Robot That Knows It Is Struggling Plans More Conservatively",
+    "authors": [
+      "Amin Nagiwale",
+      "Kiran Akella"
+    ],
+    "affiliations": [
+      "RDEE DRDO"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_01",
+    "keywords": [
+      "AI-Enabled Robotics",
+      "Dual Arm Manipulation",
+      "Reactive and Sensor-Based Planning"
+    ]
+  },
+  {
+    "id": "TI12.2",
+    "title": "Embedding Classical Balance Control Principles in Reinforcement Learning for Humanoid Recovery",
+    "authors": [
+      "Nehar Poddar",
+      "Stephen McCrory",
+      "Luigi Penco",
+      "Geoffrey Clark",
+      "Hakki Erhan Sevil",
+      "Robert J. Griffin"
+    ],
+    "affiliations": [
+      "IHMC, UWF",
+      "Atom Computing",
+      "Institute for Human and Machine Congtion (IHMC)",
+      "ASU",
+      "University of West Florida",
+      "Institute for Human and Machine Cognition (IHMC)"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_02",
+    "keywords": [
+      "Body Balancing",
+      "Reinforcement Learning",
+      "Multi-Contact Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TI12.3",
+    "title": "Subject-Independent Pre-Movement Gait Intent Decoding from Dry-Electrode EEG: A Deployment-Profiled Benchmark and a Real-Time Trigger Interface for Lower-Limb Exoskeletons",
+    "authors": [
+      "Shweta Singh",
+      "Yugandhar Kulkarni",
+      "Vaishnavi Sonawane"
+    ],
+    "affiliations": [
+      "Defence Research & Development Organisation (Engineers)",
+      "DES Pune University"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_03",
+    "keywords": [
+      "Brain-Machine Interfaces",
+      "Rehabilitation Robotics"
+    ]
+  },
+  {
+    "id": "TI12.4",
+    "title": "OmniVIC: A Self-Improving Variable Impedance Controller with Vision-Language In-Context Learning for Safe Robotic Manipulation",
+    "authors": [
+      "Heng Zhang",
+      "Wei-Hsing Huang",
+      "Gokhan Solak",
+      "Arash Ajoudani"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Georgia Institute of Technology",
+      "Italian Institute of Technology, Genoa",
+      "Istituto Italiano Di Tecnologia"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_04",
+    "keywords": [
+      "Compliance and Impedance Control",
+      "AI-Based Methods",
+      "AI-Enabled Robotics"
+    ]
+  },
+  {
+    "id": "TI12.5",
+    "title": "Heterogeneous Sparse Force Models for Robotic Soil Probing",
+    "authors": [
+      "Sacha Morris",
+      "Yuqing Zhu",
+      "Matthew Howard"
+    ],
+    "affiliations": [
+      "King's College London"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_05",
+    "keywords": [
+      "Contact Modeling",
+      "Model Learning for Control",
+      "Force Control"
+    ]
+  },
+  {
+    "id": "TI12.6",
+    "title": "Whole-Body Humanoid Control Via Stochastic Motion Tokenization",
+    "authors": [
+      "Michael Drolet",
+      "Oleg Arenz",
+      "Jan Peters"
+    ],
+    "affiliations": [
+      "Technische Universität Darmstadt",
+      "TU Darmstadt"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_06",
+    "keywords": [
+      "Deep Learning Methods",
+      "Imitation Learning",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "TI12.7",
+    "title": "QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-Driven Robots",
+    "authors": [
+      "Kento Kawaharazuka",
+      "Yoshimoto Ribayashi",
+      "Takahiro Hattori",
+      "Shunnosuke Yoshimura",
+      "Kei Okada"
+    ],
+    "affiliations": [
+      "The University of Tokyo"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_07",
+    "keywords": [
+      "Engineering for Robotic Systems",
+      "Tendon/Wire Mechanism",
+      "Biomimetics"
+    ]
+  },
+  {
+    "id": "TI12.8",
+    "title": "Shock Mitigation and Fall Recovery for a Humanoid Robot Utilizing the Opening and Closing Mechanisms of a Folding Umbrella and a Balance Strategy",
+    "authors": [
+      "Taiki Masubuchi",
+      "Tomoya Miura",
+      "Shunsuke Kudoh",
+      "Kohei Kimura"
+    ],
+    "affiliations": [
+      "The University of Electro-Communications"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_08",
+    "keywords": [
+      "Failure Detection and Recovery",
+      "Mechanism Design",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "TI12.9",
+    "title": "A Water-Hydraulic, Electronics-Free Robotic Hand for Remote Manipulation with Adjustable Transmission-Path Compliance",
+    "authors": [
+      "Yuki Nakamura",
+      "Tomoyuki Noda",
+      "Yoshihiro Nakata"
+    ],
+    "affiliations": [
+      "The University of Electro-Communications",
+      "ATR Computational Neuroscience Laboratories"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_09",
+    "keywords": [
+      "Grippers and Other End-Effectors",
+      "Compliant Joints and Mechanisms",
+      "Robotics in Hazardous Fields"
+    ]
+  },
+  {
+    "id": "TI12.10",
+    "title": "Vision–Language Pose Correction and Automatic IK Configuration for Human-To-Robot Pose Transfer",
+    "authors": [
+      "Haziq Razali",
+      "Nizar Ouarti"
+    ],
+    "affiliations": [
+      "Institute of Advanced Computing and Intelligence, A*STAR",
+      "ISIR, Sorbonne Universite"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_10",
+    "keywords": [
+      "Human and Humanoid Motion Analysis and Synthesis",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "TI12.11",
+    "title": "Active Perception of Upper-Limb Functional Mobility through Human-Robot Handovers",
+    "authors": [
+      "Francesco Semeraro",
+      "Marta Lagomarsino",
+      "Alberto Ranavolo",
+      "Arash Ajoudani"
+    ],
+    "affiliations": [
+      "Italian Institute of Technoloy",
+      "Istituto Italiano Di Tecnologia",
+      "INAIL"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_11",
+    "keywords": [
+      "Human-Robot Collaboration",
+      "Human-Aware Motion Planning"
+    ]
+  },
+  {
+    "id": "TI12.12",
+    "title": "Compliant Leg Joints for Humanoids: Parallel vs. Series Elasticity in RL-Based Locomotion",
+    "authors": [
+      "Irene Frizza",
+      "Max Austin",
+      "Kohei Nakajima"
+    ],
+    "affiliations": [
+      "The University of Tokyo",
+      "University of Tokyo"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_12",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Compliant Joints and Mechanisms",
+      "Biomimetics"
+    ]
+  },
+  {
+    "id": "TI12.13",
+    "title": "Chasing Stability: Humanoid Running Via Control Lyapunov Function Guided Reinforcement Learning",
+    "authors": [
+      "Zachary Olkin",
+      "Kejun Li",
+      "William Compton",
+      "Aaron Ames"
+    ],
+    "affiliations": [
+      "California Institute of Technology"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_13",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "TI12.14",
+    "title": "Hierarchical Vision-Language Planning and Monitoring for Multi-Step Humanoid Manipulation",
+    "authors": [
+      "André Schakkal",
+      "Ben Zandonati",
+      "Navid Azizan"
+    ],
+    "affiliations": [
+      "EPFL",
+      "Massachusetts Institute of Technology",
+      "MIT"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_14",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "Reinforcement Learning",
+      "Autonomous Agents"
+    ]
+  },
+  {
+    "id": "TI12.16",
+    "title": "Learning Category-Level Last-Meter Navigation from RGB Demonstrations of a Single-Instance",
+    "authors": [
+      "Tzu-Hsien Lee",
+      "Fidan Mahmudova",
+      "Karthik Desingh"
+    ],
+    "affiliations": [
+      "University of Minnesota"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_16",
+    "keywords": [
+      "Imitation Learning",
+      "Vision-Based Navigation",
+      "Mobile Manipulation"
+    ]
+  },
+  {
+    "id": "TI12.17",
+    "title": "EulerFlow: Inverse-Dynamics-Guided Flow Matching for Humanoid Motion Generation",
+    "authors": [
+      "William Bartel",
+      "Patrick M. Wensing"
+    ],
+    "affiliations": [
+      "Notre Dame",
+      "University of Notre Dame"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_17",
+    "keywords": [
+      "Imitation Learning",
+      "Whole-Body Motion Planning and Control",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "TI12.18",
+    "title": "Closing the Lab-To-Store Gap: A Data-Efficient Post-Training and Experience-Driven Learning VLA Framework for Retail Humanoids",
+    "authors": [
+      "Roger Sala Sisó",
+      "Tiago Silvério",
+      "Tran Nguyen Le",
+      "Jakob Sand"
+    ],
+    "affiliations": [
+      "HIVE Robots",
+      "Hive",
+      "Technical University of Denmark",
+      "Hive Robots, Founder"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_18",
+    "keywords": [
+      "Inventory Management",
+      "Human Factors and Human-in-the-Loop",
+      "Learning from Demonstration"
+    ]
+  },
+  {
+    "id": "TI12.19",
+    "title": "Learning Manipulation from Few Human Videos Via Mesh-Grounded Keypoint Constraints and Reinforcement Learning",
+    "authors": [
+      "Sebastian Rietsch",
+      "David Schneider",
+      "Jianfeng Gao",
+      "Tamim Asfour"
+    ],
+    "affiliations": [
+      "Karlsruhe Institute of Technology (KIT)",
+      "Karlsruhe Institute of Technology"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_19",
+    "keywords": [
+      "Learning from Demonstration",
+      "Reinforcement Learning",
+      "Imitation Learning"
+    ]
+  },
+  {
+    "id": "TI12.20",
+    "title": "Synergistic Action and Style Priors for Learning Legged Locomotion",
+    "authors": [
+      "Oliver Hausdörfer",
+      "Alexander von Rohr",
+      "Éric Lefort",
+      "Angela P. Schoellig"
+    ],
+    "affiliations": [
+      "Technical University of Munich (Chair of Safety, Performance and Reliability for Learning Systems, Prof. Angela Schoellig)",
+      "Technical University of Munich",
+      "University of Toronto",
+      "TU Munich"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_20",
+    "keywords": [
+      "Legged Robots",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "TI12.21",
+    "title": "OpenDoors: Perception-Guided Opening of Multi-Variant Domestic Fixtures",
+    "authors": [
+      "Shady Nasrat",
+      "Minseong Jo",
+      "Dongwoon Song",
+      "Yeri Park",
+      "Joonyoung Kim",
+      "Taewoong Kang",
+      "Eunyoung Choi",
+      "Woongcheol Choi",
+      "Seonil Lee",
+      "Seung-Joon Yi"
+    ],
+    "affiliations": [
+      "Pusan National University"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_21",
+    "keywords": [
+      "Mobile Manipulation",
+      "Perception for Grasping and Manipulation",
+      "Manipulation Planning"
+    ]
+  },
+  {
+    "id": "TI12.22",
+    "title": "Ruka-V2: Tendon-Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning",
+    "authors": [
+      "Xinqi Liu",
+      "Ruoxi Hu",
+      "Alejandro Ojeda Olarte",
+      "Zhuoran Chen",
+      "Kenneth Ma",
+      "Charles Cheng Ji",
+      "Lerrel Pinto",
+      "Raunaq Mahesh Bhirangi",
+      "Irmak Guzey"
+    ],
+    "affiliations": [
+      "NYU",
+      "New York University",
+      "New York University Shanghai"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_22",
+    "keywords": [
+      "Multifingered Hands",
+      "Dexterous Manipulation",
+      "Imitation Learning"
+    ]
+  },
+  {
+    "id": "TI12.23",
+    "title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation across Diverse Humanoid Embodiments",
+    "authors": [
+      "Quan-Dung Pham",
+      "Anh Dao",
+      "THE ANH NGUYEN",
+      "Nam Dang",
+      "Dinh Minh Nguyen",
+      "Nguyen Viet Tri Pham",
+      "Tran Duc Hung Nguyen",
+      "Bach Dao",
+      "Pham Tuyen Le",
+      "Van-Truong Nguyen",
+      "Quan Nguyen"
+    ],
+    "affiliations": [
+      "VinMotion",
+      "Vinmotion",
+      "VinUniversity",
+      "University of Southern California"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_23",
+    "keywords": [
+      "Performance Evaluation and Benchmarking",
+      "Perception-Action Coupling",
+      "Autonomous Vehicle Navigation"
+    ]
+  },
+  {
+    "id": "TI12.24",
+    "title": "Task-Activated Modular Perception with Shared World State across Five Service-Robot Embodiments",
+    "authors": [
+      "Dongwoon Song",
+      "Shady Nasrat",
+      "Minseong Jo",
+      "Yeri Park",
+      "Gijae Ahn",
+      "Taewoong Kang",
+      "Joonyoung Kim",
+      "Jieun Jeong",
+      "Wonjung Chang",
+      "Seung-Joon Yi"
+    ],
+    "affiliations": [
+      "Pusan National University"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_24",
+    "keywords": [
+      "Physical Human-Robot Interaction",
+      "Human-Robot Collaboration",
+      "Sensor Fusion"
+    ]
+  },
+  {
+    "id": "TI12.25",
+    "title": "Design and Characterization of a Jamming-Based Low-Cost Prosthetic Hand",
+    "authors": [
+      "Sophie Jacqmotte-Parks",
+      "Nicolas Katigbak",
+      "Elias Pedroza",
+      "Parnia Ayoubi",
+      "Michael Abbott"
+    ],
+    "affiliations": [
+      "Santa Clara University"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_25",
+    "keywords": [
+      "Prosthetics and Exoskeletons",
+      "Grasping",
+      "Physically Assistive Devices"
+    ]
+  },
+  {
+    "id": "TI12.26",
+    "title": "Simulation of Adaptive Running with Flexible Sports Prosthesis Using Reinforcement Learning of Hybrid-Link System",
+    "authors": [
+      "Yuta Shimane",
+      "Ko Yamamoto"
+    ],
+    "affiliations": [
+      "The University of Tokyo",
+      "University of Tsukuba"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_26",
+    "keywords": [
+      "Prosthetics and Exoskeletons",
+      "Human and Humanoid Motion Analysis and Synthesis",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "TI12.27",
+    "title": "A Minimal Layered Control Architecture for Robust Humanoid Locomotion",
+    "authors": [
+      "Blake Werner",
+      "Lizhi Yang",
+      "Aaron Ames"
+    ],
+    "affiliations": [
+      "California Institute of Technology"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_27",
+    "keywords": [
+      "Reinforcement Learning",
+      "Humanoid and Bipedal Locomotion",
+      "AI-Enabled Robotics"
+    ]
+  },
+  {
+    "id": "TI12.28",
+    "title": "Semantic-Geometric Task Representations for Bimanual Manipulation from Human Demonstrations to Robot Action Planning",
+    "authors": [
+      "Franziska Herbert",
+      "Vignesh Prasad",
+      "Han Liu",
+      "Dorothea Koert",
+      "Georgia Chalvatzaki"
+    ],
+    "affiliations": [
+      "TU Darmstadt",
+      "Technische Universität Darmstadt",
+      "Technische Universitaet Darmstadt"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_28",
+    "keywords": [
+      "Representation Learning",
+      "Bimanual Manipulation",
+      "Semantic Scene Understanding"
+    ]
+  },
+  {
+    "id": "TI12.29",
+    "title": "A Multimodal Data-Collection Framework Linking Avatar-Centric Observations and Operator-Centric Signals through a Whole-Body Android Avatar",
+    "authors": [
+      "Kaoruko Shinkawa",
+      "Yuma Kabe",
+      "Chenfei XU",
+      "Yuya Okadome",
+      "Yutaka Nakamura",
+      "Yoshihiro Nakata"
+    ],
+    "affiliations": [
+      "The University of Electro-Communications",
+      "Osaka University",
+      "Tokyo University of Science",
+      "RIKEN"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_29",
+    "keywords": [
+      "Social HRI",
+      "Multi-Modal Perception for HRI",
+      "Telerobotics and Teleoperation"
+    ]
+  },
+  {
+    "id": "TI12.31",
+    "title": "Task-Agnostic Control for an Upper Limb Multi-Joint Exoskeleton Via End-Effector Motion Prediction",
+    "authors": [
+      "Andrea Campanelli",
+      "Michele Francesco Penna",
+      "Luca Giordano",
+      "Lorenzo Amato",
+      "Davide Astarita",
+      "Emanuele Gruppioni",
+      "Nicola Vitiello",
+      "Simona Crea",
+      "Emilio Trigili"
+    ],
+    "affiliations": [
+      "Scuola Superiore Sant'Anna",
+      "Scuola Superiore Sant’Anna",
+      "INAIL Prosthesis Center",
+      "Scuola Superiore Sant Anna",
+      "Scuola Superiore Sant'Anna, the BioRobotics Institute"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_31",
+    "keywords": [
+      "Wearable Robotics",
+      "Prosthetics and Exoskeletons",
+      "Rehabilitation Robotics"
+    ]
+  },
+  {
+    "id": "TI12.32",
+    "title": "SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance",
+    "authors": [
+      "zeji yi",
+      "Guanqi He",
+      "Xiaofeng Guo",
+      "Guannan Qu",
+      "Pieter Abbeel",
+      "Yan Duan",
+      "Karen Liu",
+      "Guanya Shi"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Carnegie Mellon Univeristy",
+      "UC Berkeley",
+      "Amazon",
+      "Stanford University"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_32",
+    "keywords": [
+      "Whole-Body Motion Planning and Control",
+      "Collision Avoidance",
+      "Machine Learning for Robot Control"
+    ]
+  },
+  {
+    "id": "TI12.33",
+    "title": "Adaptive Whole-Body MPC with Optimal Posture Planning for Humanoid Robots under Unknown Payloads",
+    "authors": [
+      "Manh Cuong Nguyen",
+      "Duc Cuong Vu",
+      "Viet Anh Vu",
+      "Duc Tuan Pham",
+      "Toan Nguyen",
+      "Minh Hiep Phung",
+      "Ngo Anh Vien",
+      "Minh Nhat Vu"
+    ],
+    "affiliations": [
+      "VinRobotics",
+      "Nanyang Technological University (NTU), Singapore",
+      "Vinrobotics",
+      "Hanoi University of Science and Technology",
+      "Bosch GmbH",
+      "VinUni"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_33",
+    "keywords": [
+      "Whole-Body Motion Planning and Control",
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "TI12.34",
+    "title": "Coordinated Humanoid Manipulation with Choice Policies",
+    "authors": [
+      "Haozhi Qi",
+      "Yen-Jen Wang",
+      "Toru Lin",
+      "Brent Yi",
+      "Yi Ma",
+      "Koushil Sreenath",
+      "Jitendra Malik"
+    ],
+    "affiliations": [
+      "UChicago",
+      "University of California, Berkeley",
+      "University of Illinois at Urbana-Champaign",
+      "UC Berkeley"
+    ],
+    "session": "Interactive 1",
+    "code": "TI12",
+    "date": "2026-12-08",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti12_34",
+    "keywords": [
+      "Bimanual Manipulation",
+      "Dexterous Manipulation",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "TI22.1",
+    "title": "PLATO Hand: Shaping Contact Behavior with Fingernails for Precise Manipulation",
+    "authors": [
+      "Dong Ho Kang",
+      "Aaron Kim",
+      "Mingyo Seo",
+      "Kazuto Yokoyama",
+      "Tetsuya Narita",
+      "Luis Sentis"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin",
+      "University of Central Florida",
+      "Sony Group Corporation"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_01",
+    "keywords": [
+      "Multifingered Hands",
+      "Mechanism Design",
+      "Dexterous Manipulation"
+    ]
+  },
+  {
+    "id": "TI22.2",
+    "title": "Caging Vision-Language Navigation for Legged Robots Via Barrier-Certified Safety Architecture",
+    "authors": [
+      "Abhijeet Mangesh Kulkarni",
+      "Saimouli Katragadda",
+      "Yuze Du",
+      "Zijun Sha",
+      "Guoquan (Paul) Huang"
+    ],
+    "affiliations": [
+      "University of Delaware",
+      "Toyota Motor Corporation"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_02",
+    "keywords": [
+      "AI-Enabled Robotics",
+      "Collision Avoidance",
+      "Vision-Based Navigation"
+    ]
+  },
+  {
+    "id": "TI22.3",
+    "title": "A Unified Compliant Torque Control Framework for Floating-Base Robots Using Reinforcement Learning-Based Center-Of-Mass Impedance Modulation",
+    "authors": [
+      "Lin Zhou",
+      "Yibin Wang",
+      "Abdulaziz Alrais",
+      "Emmanouil Spyrakos-Papastavridis"
+    ],
+    "affiliations": [
+      "King’s College London",
+      "King's College London"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_03",
+    "keywords": [
+      "Body Balancing",
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TI22.4",
+    "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands Via Self-Consistency under Contact Constraints",
+    "authors": [
+      "Leon Sievers",
+      "Berthold Bäuml"
+    ],
+    "affiliations": [
+      "Technical University of Munich"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_04",
+    "keywords": [
+      "Calibration and Identification",
+      "In-Hand Manipulation",
+      "Dexterous Manipulation"
+    ]
+  },
+  {
+    "id": "TI22.5",
+    "title": "Host-Executed, Gain-Scheduled Impedance Control: Measuring and Reducing the Sim-To-Real Gap in Humanoid Robot Locomotion",
+    "authors": [
+      "SeongHoon Jang",
+      "Junhee Won",
+      "UIJIN KIM",
+      "Jeakweon Han"
+    ],
+    "affiliations": [
+      "Hanyang University",
+      "AeiROBOT"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_05",
+    "keywords": [
+      "Control Architectures and Programming",
+      "Humanoid and Bipedal Locomotion",
+      "Model Learning for Control"
+    ]
+  },
+  {
+    "id": "TI22.6",
+    "title": "Adapting Rigid-Body Dynamics Derivatives for Constraint Embedding Closed-Chain Models",
+    "authors": [
+      "Daniel Volpi",
+      "Patrick M. Wensing"
+    ],
+    "affiliations": [
+      "University of Notre Dame"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_06",
+    "keywords": [
+      "Dynamics",
+      "Optimization and Optimal Control"
+    ]
+  },
+  {
+    "id": "TI22.7",
+    "title": "Swenoid: An Open-Source and Customizable Humanoid Robot",
+    "authors": [
+      "Martin Orrje",
+      "Arvid Eriksson",
+      "David Broman"
+    ],
+    "affiliations": [
+      "KTH Royal Institute of Technology"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_07",
+    "keywords": [
+      "Engineering for Robotic Systems",
+      "Humanoid Robot Systems",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "TI22.8",
+    "title": "Toward Geometry-Scalable Whole-Body Touch for Humanoids: A 3D-Printed Conformal EIT Skin",
+    "authors": [
+      "Haofeng Chen",
+      "Carson Kohlbrenner",
+      "Jiri Kubik",
+      "Lukas Rustler",
+      "Alexander Dickhans",
+      "Karel Bartůněk",
+      "Alessandro Roncone",
+      "Hyosang Lee",
+      "Matej Hoffmann"
+    ],
+    "affiliations": [
+      "Czech Technical University in Prague",
+      "University of Colorado Boulder",
+      "Ceske Vysoke Uceni Technicke V Praze",
+      "Czech Technical University in Prague, Faculty of Electrical Engineering",
+      "Eindhoven University of Technology"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_08",
+    "keywords": [
+      "Force and Tactile Sensing",
+      "Additive Manufacturing"
+    ]
+  },
+  {
+    "id": "TI22.9",
+    "title": "Tactile-Sensor-Free Multi-Contact Force Estimation Using Signed Distance Fields",
+    "authors": [
+      "Gonzalo Espinoza",
+      "Adrian Prados",
+      "Alberto Mendez",
+      "Ramon Barber"
+    ],
+    "affiliations": [
+      "Universidad Carlos III De Madrid",
+      "Universidad Carlos III of Madrid"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_09",
+    "keywords": [
+      "Force and Tactile Sensing",
+      "Contact Modeling",
+      "Grasping"
+    ]
+  },
+  {
+    "id": "TI22.10",
+    "title": "Investigating Active Sampling for Hardness Classification with Vision-Based Tactile Sensors",
+    "authors": [
+      "Junyi Chen",
+      "Frederik Heller",
+      "Mario Alejandro Gomez Andreu",
+      "Boris Belousov",
+      "Tim Schneider",
+      "Lisa Lin",
+      "Katja Doerschner",
+      "Knut Drewing",
+      "Jan Peters",
+      "Alap Kshirsagar"
+    ],
+    "affiliations": [
+      "TU Darmstadt",
+      "Technische Universität Darmstadt",
+      "Technical University Darmstadt",
+      "Vesoma GmbH",
+      "Justus-Liebig-Universität Gießen",
+      "Justus Liebig University Giessen",
+      "Giessen University",
+      "Indian Institute of Technology Delhi - Abu Dhabi"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_10",
+    "keywords": [
+      "Force and Tactile Sensing",
+      "Probabilistic Inference",
+      "Deep Learning Methods"
+    ]
+  },
+  {
+    "id": "TI22.11",
+    "title": "Capturability-Aware Footstep Planning in Cluttered Environments: A Recursively Feasible Sequential MPC on Axis-Aligned Safe Corridors",
+    "authors": [
+      "Athanasios Kyriakopoulos",
+      "Shubham Kumbhar",
+      "Kunal Sanjay Narkhede",
+      "Abhijeet Mangesh Kulkarni",
+      "Ioannis Poulakakis"
+    ],
+    "affiliations": [
+      "University of California, Berkeley",
+      "University of Delaware",
+      "National Technical University of Athens"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_11",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Collision Avoidance",
+      "Motion and Path Planning"
+    ]
+  },
+  {
+    "id": "TI22.12",
+    "title": "MPC-RL: Accelerating and Scaling MPC-Guided Reinforcement Learning for Humanoid Locomotion and Manipulation",
+    "authors": [
+      "Junheng Li",
+      "Liang Wu",
+      "Sergio Esteban",
+      "Lizhi Yang",
+      "Jan Drgona",
+      "Aaron Ames"
+    ],
+    "affiliations": [
+      "California Institute of Technology",
+      "Johns Hopkins University"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_12",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Optimization and Optimal Control",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "TI22.13",
+    "title": "Thinking on Its Feet: Terrain-Aware Hierarchical Control with Proprioceptive Feedback for Humanoid Navigation",
+    "authors": [
+      "Yuhai Wang",
+      "Chenghao Wang",
+      "Xianyao Li",
+      "Zening Teng",
+      "Xiao Hu",
+      "Rongxuan Zhou",
+      "Alireza Ramezani",
+      "Jing Du",
+      "Yang Ye"
+    ],
+    "affiliations": [
+      "Northeastern University",
+      "University of Florida",
+      "University of Illinois Urbana-Champaign"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_13",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "AI-Enabled Robotics",
+      "Robotics in Hazardous Fields"
+    ]
+  },
+  {
+    "id": "TI22.14",
+    "title": "CUE7 Slalom: State-Aware RL and Error-State MPC for Autonomous Navigation of a Wheel-Legged Humanoid",
+    "authors": [
+      "Masato Tsuru",
+      "Kai Inagaki",
+      "Ryota Suwa",
+      "Takahiro Ito",
+      "Mitsuki Morita",
+      "Yuya Yasui",
+      "Shugo Tamaru",
+      "Kento Inuzuka",
+      "Takayoshi Tsujimoto"
+    ],
+    "affiliations": [
+      "Toyota Motor Corporation"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_14",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "Art and Entertainment Robotics",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "TI22.15",
+    "title": "RoMoCo: Robotic Motion Control Toolbox for Reduced-Order Model-Based Locomotion on Bipedal and Humanoid Robots",
+    "authors": [
+      "Min Dai",
+      "Aaron Ames"
+    ],
+    "affiliations": [
+      "California Institute of Technology"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_15",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "Humanoid and Bipedal Locomotion",
+      "Human and Humanoid Motion Analysis and Synthesis"
+    ]
+  },
+  {
+    "id": "TI22.16",
+    "title": "Design and Analysis of a Nonlinear Parallel-Mechanism Coupling for Dynamic Humanoid Legs",
+    "authors": [
+      "Rohit Kumar",
+      "Heiner Peters",
+      "Felix Wiebe",
+      "Franek Stark",
+      "Janne Janzen",
+      "Dennis Mronga",
+      "Shubham Vyas",
+      "Frank Kirchner"
+    ],
+    "affiliations": [
+      "DFKI GmbH",
+      "DFKI",
+      "DFKI GmbH Robotics Innovation Center",
+      "Robotics Innovation Center, DFKI GmbH",
+      "German Research Center for Artificial Intelligence GmbH",
+      "German Research Center for Artificial Intelligence",
+      "University of Bremen"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_16",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "Parallel Robots",
+      "Actuation and Joint Mechanisms"
+    ]
+  },
+  {
+    "id": "TI22.17",
+    "title": "Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning",
+    "authors": [
+      "Shota Nomura",
+      "Takayuki Osa",
+      "Yasuhiro Kato",
+      "Kazuki Ota",
+      "Naoki Shitanda",
+      "Tatsuya Harada"
+    ],
+    "affiliations": [
+      "The University of Tokyo",
+      "RIKEN",
+      "University of Tokyo"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_17",
+    "keywords": [
+      "Imitation Learning",
+      "Bimanual Manipulation",
+      "Learning from Demonstration"
+    ]
+  },
+  {
+    "id": "TI22.18",
+    "title": "Mobile Pedipulation for Object Sliding Via Hierarchical Control on a Wheeled Bipedal Robot",
+    "authors": [
+      "Yue Qin",
+      "Yulun Zhuang",
+      "Zelin Shen",
+      "Yanran Ding"
+    ],
+    "affiliations": [
+      "University of Michigan"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_18",
+    "keywords": [
+      "Legged Robots",
+      "Optimization and Optimal Control",
+      "Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TI22.19",
+    "title": "Semantic and Density-Aware Planning for Accessibility-Preserving Multi-Object Placement",
+    "authors": [
+      "Benno Wingender",
+      "Nils Dengler",
+      "Nicolas Tom Busch",
+      "Sicong Pan",
+      "Maren Bennewitz"
+    ],
+    "affiliations": [
+      "University of Bonn",
+      "Technical University of Darmstadt"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_19",
+    "keywords": [
+      "Manipulation Planning"
+    ]
+  },
+  {
+    "id": "TI22.20",
+    "title": "Energy-Based Closed-Form Solution of the Divergent Component of Motion for Nonlinear Inverted Pendulum Trajectories",
+    "authors": [
+      "Daiki Morozumi",
+      "Tadashi Sumioka",
+      "Hirofumi Shin"
+    ],
+    "affiliations": [
+      "Honda R&D Co .Ltd",
+      "Honda R&D Co., Ltd"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_20",
+    "keywords": [
+      "Dynamics",
+      "Motion Control",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "TI22.21",
+    "title": "ARGOS: Affordance-Based Reasoning and Grasping from Object Shape Reconstruction",
+    "authors": [
+      "Alberto Mendez",
+      "Gonzalo Espinoza",
+      "Adrian Prados",
+      "Ramon Barber"
+    ],
+    "affiliations": [
+      "Universidad Carlos III De Madrid",
+      "Universidad Carlos III of Madrid"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_21",
+    "keywords": [
+      "Perception for Grasping and Manipulation",
+      "Recognition",
+      "Semantic Scene Understanding"
+    ]
+  },
+  {
+    "id": "TI22.22",
+    "title": "LEAP: Learning Emergent Active Perception for Quadruped Navigation",
+    "authors": [
+      "Umit Bora Gökbakan",
+      "Stephane Caron",
+      "Philippe Soueres"
+    ],
+    "affiliations": [
+      "Inria",
+      "CNRS and Sorbonne University",
+      "LAAS-CNRS"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_22",
+    "keywords": [
+      "Perception-Action Coupling",
+      "Legged Robots",
+      "Vision-Based Navigation"
+    ]
+  },
+  {
+    "id": "TI22.23",
+    "title": "An Internet-Connected, Electronic Task Board to Benchmark Robot Reaction Time, Shape Tracing, Text Comprehension and Tool Use",
+    "authors": [
+      "Peter So",
+      "Sami Haddadin",
+      "Eckehard Steinbach"
+    ],
+    "affiliations": [
+      "Technical University of Munich",
+      "Mohamed Bin Zayed University of Artificial Intelligence"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_23",
+    "keywords": [
+      "Performance Evaluation and Benchmarking",
+      "Dexterous Manipulation",
+      "Social HRI"
+    ]
+  },
+  {
+    "id": "TI22.24",
+    "title": "DoublyAware: Dual Planning and Policy Awareness for Temporal Difference Learning in Humanoid Locomotion",
+    "authors": [
+      "Khang Nguyen",
+      "An T. Le",
+      "Jan Peters",
+      "Minh Nhat Vu"
+    ],
+    "affiliations": [
+      "Mohamed Bin Zayed University of Artificial Intelligence",
+      "VinUniversity",
+      "Technische Universität Darmstadt",
+      "VinUni"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_24",
+    "keywords": [
+      "Reinforcement Learning",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "TI22.25",
+    "title": "Safety-Gated Sim-To-Real: Pre-Deployment Verification of Policies",
+    "authors": [
+      "Mohamad Hosein Danesh",
+      "Maxime Wabartha",
+      "Stanley Wu",
+      "Joelle Pineau",
+      "Hsiu-Chin Lin"
+    ],
+    "affiliations": [
+      "McGill University"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_25",
+    "keywords": [
+      "Reinforcement Learning",
+      "Robot Safety",
+      "Deep Learning Methods"
+    ]
+  },
+  {
+    "id": "TI22.26",
+    "title": "DexDirect: Direct Kinesthetic Arm Guidance for Efficient Dexterous Demonstration Collection",
+    "authors": [
+      "Beom Jun Kim",
+      "Shiu-Jen Wang",
+      "Jonathan Liu",
+      "Alvin Zhu",
+      "Quanyou Wang",
+      "Hanzhang Fang",
+      "Feng Xu",
+      "Mingzhang Zhu",
+      "Yuchen Cui",
+      "Dennis Hong"
+    ],
+    "affiliations": [
+      "University of California, Los Angeles",
+      "University of California Los Angeles",
+      "UCLA"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_26",
+    "keywords": [
+      "Telerobotics and Teleoperation",
+      "Dexterous Manipulation",
+      "Human Factors and Human-in-the-Loop"
+    ]
+  },
+  {
+    "id": "TI22.27",
+    "title": "Throwing a Tight Spiral American Football by a Humanoid Robot",
+    "authors": [
+      "Zaid Mahboob",
+      "Bowen Weng"
+    ],
+    "affiliations": [
+      "Iowa State University"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_27",
+    "keywords": [
+      "Whole-Body Motion Planning and Control",
+      "Humanoid Robot Systems",
+      "Optimization and Optimal Control"
+    ]
+  },
+  {
+    "id": "TI22.28",
+    "title": "RL-Augmented MPC for Non-Gaited Legged and Hybrid Locomotion",
+    "authors": [
+      "Andrea Patrizi",
+      "Carlo Rizzardo",
+      "Arturo Laurenzi",
+      "Francesco Ruscelli",
+      "Luca Rossini",
+      "Nikos Tsagarakis"
+    ],
+    "affiliations": [
+      "Istituto Italiano Di Tecnologia"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_28",
+    "keywords": [
+      "Whole-Body Motion Planning and Control",
+      "Reinforcement Learning",
+      "Legged Robots"
+    ]
+  },
+  {
+    "id": "TI22.30",
+    "title": "Relative Contact Velocity-Controlled Hand-Object Mechanism for Dexterous Tool Manipulation",
+    "authors": [
+      "Sunyu Wang",
+      "Jean Oh",
+      "Nancy S Pollard"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_30",
+    "keywords": [
+      "Dexterous Manipulation",
+      "In-Hand Manipulation",
+      "Multifingered Hands"
+    ]
+  },
+  {
+    "id": "TI22.31",
+    "title": "PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction",
+    "authors": [
+      "Peizhen Li",
+      "Longbing Cao",
+      "Megani Rajendran",
+      "Timothy Liu",
+      "Aik Beng Ng",
+      "Simon See"
+    ],
+    "affiliations": [
+      "Macquarie University",
+      "NVIDIA"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_31",
+    "keywords": [
+      "Natural Dialog for HRI",
+      "Social HRI",
+      "Acceptability and Trust"
+    ]
+  },
+  {
+    "id": "TI22.32",
+    "title": "Let the Body Follow: Coupled Egocentric Control for Whole-Body Robot Teleoperation",
+    "authors": [
+      "Tsung-Chi Lin",
+      "Yichen Xie",
+      "Chien-Ming Huang"
+    ],
+    "affiliations": [
+      "New Jersey Institute of Technology",
+      "Johns Hopkins University"
+    ],
+    "session": "Interactive 2",
+    "code": "TI22",
+    "date": "2026-12-08",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#ti22_32",
+    "keywords": [
+      "Telerobotics and Teleoperation",
+      "Human Factors and Human-in-the-Loop",
+      "Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TO21.1",
+    "title": "What Matters in Humanoid General Motion Tracking? an Empirical Study",
+    "authors": [
+      "Fabio Amadio",
+      "Enrico Mingo Hoffman"
+    ],
+    "affiliations": [
+      "Inria",
+      "INRIA Nancy - Grand Est"
+    ],
+    "session": "Oral 2",
+    "code": "TO21",
+    "date": "2026-12-08",
+    "time": "15:30–15:40",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to21_01",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "Reinforcement Learning",
+      "Imitation Learning"
+    ]
+  },
+  {
+    "id": "TO21.2",
+    "title": "Ukemi-SafeFall: An Ukemi-Inspired Injury-Aware Falling and Recovery",
+    "authors": [
+      "Anh Duc Tran",
+      "Anh-Quang Vu",
+      "Loc Pham",
+      "Trong Hieu Nguyen",
+      "Chuong Nguyen Le",
+      "Quang Huy Dao",
+      "Hoang Vu Dao",
+      "Van-Truong Nguyen",
+      "Chuong Nguyen",
+      "Pham Tuyen Le",
+      "Quan Nguyen"
+    ],
+    "affiliations": [
+      "VinMotion",
+      "Vinmotion",
+      "Vinmotion, University of Girona",
+      "University of Ulsan",
+      "VinUniversity",
+      "University of Southern California"
+    ],
+    "session": "Oral 2",
+    "code": "TO21",
+    "date": "2026-12-08",
+    "time": "15:40–15:50",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to21_02",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Legged Robots",
+      "Multi-Contact Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TO21.3",
+    "title": "PATCH: Payload-Aware Compliant Teleoperation for Humanoids",
+    "authors": [
+      "Venki Parsuram",
+      "Michelle Wang",
+      "Gabriel Margolis",
+      "Pulkit Agrawal"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Google DeepMind",
+      "MIT"
+    ],
+    "session": "Oral 2",
+    "code": "TO21",
+    "date": "2026-12-08",
+    "time": "15:50–16:00",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to21_03",
+    "keywords": [
+      "Telerobotics and Teleoperation",
+      "Compliance and Impedance Control",
+      "Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "TO21.4",
+    "title": "Emotionally Expressive Locomotion on a Low-Cost Bipedal Robot Guided by Human Gait Cues",
+    "authors": [
+      "Yuta Yamabata",
+      "Kenya Mori",
+      "Joohyung Kim",
+      "Gentiane Venture"
+    ],
+    "affiliations": [
+      "The University of Tokyo",
+      "Tokyo University of Science",
+      "University of Illinois Urbana-Champaign"
+    ],
+    "session": "Oral 2",
+    "code": "TO21",
+    "date": "2026-12-08",
+    "time": "16:00–16:10",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to21_04",
+    "keywords": [
+      "Emotional Robotics",
+      "Gesture, Posture and Facial Expressions",
+      "Human and Humanoid Motion Analysis and Synthesis"
+    ]
+  },
+  {
+    "id": "TO21.5",
+    "title": "Shooting for Contact: Contact-Implicit Multiple Shooting for Dynamic Motion Retargeting",
+    "authors": [
+      "Sergio Esteban",
+      "Jason H.K. Siu",
+      "Derrick Mach",
+      "Junheng Li",
+      "Vincent Kurtz",
+      "Joel Burdick",
+      "Aaron Ames"
+    ],
+    "affiliations": [
+      "California Institute of Technology",
+      "DePaul University"
+    ],
+    "session": "Oral 2",
+    "code": "TO21",
+    "date": "2026-12-08",
+    "time": "16:10–16:20",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to21_05",
+    "keywords": [
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Whole-Body Motion Planning and Control",
+      "Legged Robots"
+    ]
+  },
+  {
+    "id": "TO21.6",
+    "title": "Blind Dexterity: Whole-Body Humanoid Manipulation Via Pure Proprioception",
+    "authors": [
+      "Aditya Bhatt",
+      "Oleg Kaidanov",
+      "Puze Liu",
+      "Jan Peters"
+    ],
+    "affiliations": [
+      "DFKI / TU Darmstadt",
+      "TU Darmstadt",
+      "Tongji University",
+      "Technische Universität Darmstadt"
+    ],
+    "session": "Oral 2",
+    "code": "TO21",
+    "date": "2026-12-08",
+    "time": "16:20–16:30",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_3.html#to21_06",
+    "keywords": [
+      "Perception for Grasping and Manipulation",
+      "Dexterous Manipulation"
+    ]
+  },
+  {
+    "id": "WO11.1",
+    "title": "Extreme High-Gain Friction Observer of Flexible Joint Robots with mathcal{L}_1 Adaptive Framework",
+    "authors": [
+      "Young Bin Lee",
+      "Tae Ho Yun",
+      "Min Jun Kim"
+    ],
+    "affiliations": [
+      "Samsung Electronics",
+      "KAIST"
+    ],
+    "session": "Oral 3",
+    "code": "WO11",
+    "date": "2026-12-09",
+    "time": "09:30–09:40",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo11_01",
+    "keywords": [
+      "Physical Human-Robot Interaction",
+      "Robust/Adaptive Control of Robotic Systems",
+      "Compliant Joint/Mechanism",
+      "Friction Compensation"
+    ]
+  },
+  {
+    "id": "WO11.2",
+    "title": "A Propagation Perspective on Recursive Forward Dynamics for Systems with Kinematic Loops",
+    "authors": [
+      "Matthew Chignoli",
+      "Nicholas Adrian",
+      "Sangbae Kim",
+      "Patrick M. Wensing"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "University of Notre Dame"
+    ],
+    "session": "Oral 3",
+    "code": "WO11",
+    "date": "2026-12-09",
+    "time": "09:40–09:50",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo11_02",
+    "keywords": [
+      "Dynamics",
+      "Recursive Algorithms",
+      "Legged Robots",
+      "Humanoid Robots"
+    ]
+  },
+  {
+    "id": "WO11.3",
+    "title": "A High Torque Differential Elastic Actuator for Robotic Legs",
+    "authors": [
+      "Nathan Carmichael",
+      "Max Shepherd"
+    ],
+    "affiliations": [
+      "Northeastern University"
+    ],
+    "session": "Oral 3",
+    "code": "WO11",
+    "date": "2026-12-09",
+    "time": "09:50–10:00",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo11_03",
+    "keywords": [
+      "Actuation and Joint Mechanisms",
+      "Legged Robots",
+      "Force Control"
+    ]
+  },
+  {
+    "id": "WO11.4",
+    "title": "Embodying Human Energy Principles in Soft-Actuated Locomotion",
+    "authors": [
+      "Philipp Mitterbach",
+      "Alexander Pogromsky",
+      "Irene Kuling"
+    ],
+    "affiliations": [
+      "Eindhoven University of Technology (TU/e)",
+      "TUE",
+      "Eindhoven University of Technology"
+    ],
+    "session": "Oral 3",
+    "code": "WO11",
+    "date": "2026-12-09",
+    "time": "10:00–10:10",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo11_04",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Soft Robot Materials and Design",
+      "Biologically-Inspired Robots"
+    ]
+  },
+  {
+    "id": "WO11.5",
+    "title": "What Gear Ratio Makes QDD Actuators Robust against Impacts? a Theoretical Limit and Interactive Tool for Legged Robots",
+    "authors": [
+      "Anton Leonhard Shu",
+      "Konrad Fruend",
+      "Fabian Beck",
+      "Tristan Ehlert",
+      "Alexander Kolb",
+      "Natalija Topalovic",
+      "Clara Maria Raschel",
+      "Sebastian Wolf",
+      "Marco Hutter",
+      "Jinoh Lee"
+    ],
+    "affiliations": [
+      "German Aerospace Center (DLR)",
+      "ETH Zurich"
+    ],
+    "session": "Oral 3",
+    "code": "WO11",
+    "date": "2026-12-09",
+    "time": "10:10–10:20",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo11_05",
+    "keywords": [
+      "Actuation and Joint Mechanisms",
+      "Legged Robots",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "WO11.6",
+    "title": "Contact Wrench Ellipse Constraints Derived from Local Link Geometry for Multi-Contact Motion Planning",
+    "authors": [
+      "Takuma Hiraoka",
+      "Hiromi Tada",
+      "Jin Hirai",
+      "Masanori Konishi",
+      "Issei Yuda",
+      "Naoki Hiraoka",
+      "Kunio Kojima",
+      "Kei Okada"
+    ],
+    "affiliations": [
+      "The University of Tokyo",
+      "Graduate School of Infomation Sceience and Technology, the University of Tokyo"
+    ],
+    "session": "Oral 3",
+    "code": "WO11",
+    "date": "2026-12-09",
+    "time": "10:20–10:30",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo11_06",
+    "keywords": [
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Optimization and Optimal Control",
+      "Contact Modeling"
+    ]
+  },
+  {
+    "id": "WI12.1",
+    "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
+    "authors": [
+      "Kenya Mori",
+      "shoichi matsuda",
+      "Taiki Ishigaki",
+      "Mehdi Benallegue",
+      "Marwan Hamze",
+      "Soh Yukizaki",
+      "Eiichi Yoshida"
+    ],
+    "affiliations": [
+      "Tokyo University of Science",
+      "AIST Japan",
+      "Kawasaki Heavy Industries, Ltd",
+      "Faculty of Advanced Engineering, Tokyo University of Science"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_01",
+    "keywords": [
+      "Actuation and Joint Mechanisms",
+      "Humanoid and Bipedal Locomotion",
+      "Motion Control"
+    ]
+  },
+  {
+    "id": "WI12.2",
+    "title": "A Face Robot Which Imitates Human Musculoskeletal Skin System and Its Evaluation on Basic Movement of Facial Expression",
+    "authors": [
+      "Shun Kaneko",
+      "Shunnosuke Yoshimura",
+      "Akihiro Miki",
+      "Kento Kawaharazuka",
+      "Kei Okada"
+    ],
+    "affiliations": [
+      "University of Tokyo",
+      "The University of Tokyo"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_02",
+    "keywords": [
+      "Biomimetics",
+      "Humanoid Robot Systems",
+      "Mechanism Design"
+    ]
+  },
+  {
+    "id": "WI12.3",
+    "title": "A Multimodal Dataset for Assistive Robotics in Elderly Care: A Case Study on Task-Based Kinematic Optimization of Humanoid Robots",
+    "authors": [
+      "Simone Nertinger",
+      "Philipp Radecker",
+      "Alexander Koenig",
+      "Daniel Rixen",
+      "Klaus Bengler"
+    ],
+    "affiliations": [
+      "Technical University of Munich",
+      "Technische Universität München"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_03",
+    "keywords": [
+      "Datasets for Human Motion",
+      "Physical Human-Robot Interaction",
+      "Performance Evaluation and Benchmarking"
+    ]
+  },
+  {
+    "id": "WI12.4",
+    "title": "Revisiting Exo2Ego in Robotics: Single-Step vs. Multi-Step Spatial Perspective Synthesis",
+    "authors": [
+      "Mouad Abrini",
+      "Mohamed Chetouani"
+    ],
+    "affiliations": [
+      "Sorbonne University"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_04",
+    "keywords": [
+      "Deep Learning for Visual Perception",
+      "Deep Learning Methods",
+      "AI-Based Methods"
+    ]
+  },
+  {
+    "id": "WI12.5",
+    "title": "Bridging the Morphology Gap: Adapting VLA Models to Dexterous Manipulation Via Intent-Conditioned Fine-Tuning",
+    "authors": [
+      "Chuanke Pang",
+      "Junyi Huang",
+      "Jianye Fang",
+      "zhijun zhao",
+      "Yaobing Wang",
+      "Kun Xu",
+      "Xilun DING"
+    ],
+    "affiliations": [
+      "Beihang University",
+      "University of Jinan",
+      "Beijing Institute of Spacecraft System Engineering",
+      "Beijing Key Laboratory of Intelligent Space Robotic Systems Technology and Applications; Beijing Institute of Spacecraft System E",
+      "Beijing University of Aeronautics & Astronautics(BUAA)"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_05",
+    "keywords": [
+      "Deep Learning in Grasping and Manipulation"
+    ]
+  },
+  {
+    "id": "WI12.6",
+    "title": "Developing Combined Manipulation and Locomotion Skills with Interaction Representation and Skill Composition",
+    "authors": [
+      "Fanxing Meng",
+      "Jing Xiao"
+    ],
+    "affiliations": [
+      "Worcester Polytechnic Institute",
+      "Worcester Polytechnic Institute (WPI)"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_06",
+    "keywords": [
+      "Developmental Robotics",
+      "Reinforcement Learning",
+      "Deep Learning in Grasping and Manipulation"
+    ]
+  },
+  {
+    "id": "WI12.7",
+    "title": "GelFin: Open Source Visual-Tactile Force Sensing and Vibrotactile Teleoperation for the ORCA Hand V1",
+    "authors": [
+      "Zhenle Liu",
+      "Yiming Wang",
+      "Xuyang Li",
+      "Yueshi Dong",
+      "Peiying Li",
+      "Ding Tang",
+      "Jieji Ren",
+      "Guoying Gu"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "University of Electronic Science and Technology of China"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_07",
+    "keywords": [
+      "Force and Tactile Sensing",
+      "Multifingered Hands",
+      "Telerobotics and Teleoperation"
+    ]
+  },
+  {
+    "id": "WI12.8",
+    "title": "Reactive Grasping with a Humanoid Hand Based on In-Hand Integrated Time-Of-Flight Sensing",
+    "authors": [
+      "Engjell Hyseni",
+      "Torben Hildebrand",
+      "Julia Starke",
+      "Fabian Reister",
+      "Tamim Asfour"
+    ],
+    "affiliations": [
+      "Karlsruhe Institute of Technology (KIT)",
+      "University of Lübeck"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_08",
+    "keywords": [
+      "Grasping",
+      "Reactive and Sensor-Based Planning",
+      "Perception for Grasping and Manipulation"
+    ]
+  },
+  {
+    "id": "WI12.9",
+    "title": "Kernel-Based Segmentation of Bimanual Human Manipulation Tasks with Coordination Priors",
+    "authors": [
+      "Andre Meixner",
+      "Joschka Haas",
+      "Christian R. G. Dreher",
+      "Tamim Asfour"
+    ],
+    "affiliations": [
+      "Karlsruhe Institute of Technology (KIT)"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_09",
+    "keywords": [
+      "Human and Humanoid Motion Analysis and Synthesis",
+      "Bimanual Manipulation",
+      "Learning from Demonstration"
+    ]
+  },
+  {
+    "id": "WI12.10",
+    "title": "Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning",
+    "authors": [
+      "Daniel Marew",
+      "Sangjun Park",
+      "Kankanige Nisal Minula Perera",
+      "Donghyun Kim"
+    ],
+    "affiliations": [
+      "University of Massachusetts Amherst"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_10",
+    "keywords": [
+      "Human and Humanoid Motion Analysis and Synthesis",
+      "Optimization and Optimal Control",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "WI12.11",
+    "title": "MESSPa: A Multi-Modal Embodiment Stimulation Shoulder Pad for Preserving the Sense of Agency in a Detachable Robotic Arm",
+    "authors": [
+      "VITVASIN VIMOLMONGKOLPORN",
+      "Guillaume GOURMELEN",
+      "Yukiko Iwasaki",
+      "Hiroyasu Iwata"
+    ],
+    "affiliations": [
+      "Waseda University",
+      "Keio University"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_11",
+    "keywords": [
+      "Human-Centered Robotics",
+      "Wearable Robotics",
+      "Haptics and Haptic Interfaces"
+    ]
+  },
+  {
+    "id": "WI12.12",
+    "title": "Can Robot Narrative Complexity Influence Human Production and Engagement in Collaborative Storytelling?",
+    "authors": [
+      "Carmela Calabrese",
+      "Maria Lombardi",
+      "Caterina Foglino",
+      "Marco Nasato",
+      "Federico Conti",
+      "Agnieszka Wykowska",
+      "Lorenzo Natale"
+    ],
+    "affiliations": [
+      "Italian Institute of Technology",
+      "Istituto Italiano Di Tecnologia"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_12",
+    "keywords": [
+      "Human-Robot Collaboration",
+      "AI-Enabled Robotics",
+      "Robotics and Automation in Life Sciences"
+    ]
+  },
+  {
+    "id": "WI12.13",
+    "title": "REACH: An RL-Based Hierarchical Humanoid Crawling Framework for Adaptable Confined Space Traversal",
+    "authors": [
+      "Shengzhang Xu",
+      "yuning Guo",
+      "WEIYI HU",
+      "Yifeng Xu",
+      "Zhongyu Li",
+      "He Kong"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Southern University of Science and Technology",
+      "University of Michigan, Ann Arbor",
+      "The Chinese University of Hong Kong"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_13",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Reinforcement Learning",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "WI12.14",
+    "title": "Learning Reusable Hybrid Motion Priors for Humanoid Locomotion from Motion Imitation",
+    "authors": [
+      "Valerio Belli",
+      "Valerio Modugno",
+      "Enrico Mingo Hoffman",
+      "Fabio Amadio"
+    ],
+    "affiliations": [
+      "IIT (Istituto Di Tecnologia Di Genova)",
+      "University College London",
+      "INRIA Nancy - Grand Est",
+      "Inria"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_14",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Reinforcement Learning",
+      "Imitation Learning"
+    ]
+  },
+  {
+    "id": "WI12.15",
+    "title": "Terrain Consistent Reference-Guided RL for Humanoid Navigation Autonomy",
+    "authors": [
+      "William Compton",
+      "Zachary Olkin",
+      "Aaron Ames"
+    ],
+    "affiliations": [
+      "California Institute of Technology",
+      "Caltech"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_15",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Reinforcement Learning",
+      "Motion and Path Planning"
+    ]
+  },
+  {
+    "id": "WI12.16",
+    "title": "Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters",
+    "authors": [
+      "Kango Yanagida",
+      "kazuki miyazawa",
+      "Takato Horii"
+    ],
+    "affiliations": [
+      "Osaka University"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_16",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Reinforcement Learning",
+      "Multi-Contact Whole-Body Motion Planning and Control"
+    ]
+  },
+  {
+    "id": "WI12.17",
+    "title": "Learn Once, Adapt Anytime: Unifying Explicit Segmentation and Pathwise Conditioning for Long-Horizon Manipulation",
+    "authors": [
+      "Adrian Prados",
+      "Alberto Mendez",
+      "Gonzalo Espinoza",
+      "Ramon Barber"
+    ],
+    "affiliations": [
+      "Universidad Carlos III De Madrid",
+      "Universidad Carlos III of Madrid"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_17",
+    "keywords": [
+      "Learning from Demonstration",
+      "Task Planning",
+      "Task and Motion Planning"
+    ]
+  },
+  {
+    "id": "WI12.18",
+    "title": "A Quasi-Direct-Drive Underactuated Asymmetric Hand for Dexterous and Efficient Grasping and Manipulation",
+    "authors": [
+      "Benjamin Davis",
+      "Chase Kidder",
+      "Hannah Stuart"
+    ],
+    "affiliations": [
+      "UC Berkeley",
+      "General Motors"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_18",
+    "keywords": [
+      "Mechanism Design",
+      "Multifingered Hands",
+      "Actuation and Joint Mechanisms"
+    ]
+  },
+  {
+    "id": "WI12.19",
+    "title": "Detecting, Grasping and Pushing a Serving Cart by a Humanoid Robot",
+    "authors": [
+      "Niklas Arlt",
+      "Andreas Gaukel",
+      "Tamim Asfour"
+    ],
+    "affiliations": [
+      "Karlsruhe Institute of Technology (KIT)",
+      "Karlsruhe Institute of Technology"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_19",
+    "keywords": [
+      "Mobile Manipulation",
+      "Service Robotics",
+      "Object Detection, Segmentation and Categorization"
+    ]
+  },
+  {
+    "id": "WI12.20",
+    "title": "Stability-Aware Retargeting for Humanoid Multi-Contact Teleoperation",
+    "authors": [
+      "Stephen McCrory",
+      "Romeo Orsolino",
+      "Dhruv Ashwinkumar Thanki",
+      "Luigi Penco",
+      "Robert J. Griffin"
+    ],
+    "affiliations": [
+      "Atom Computing",
+      "Hive Autonomy Ltd",
+      "University of Delaware",
+      "Institute for Human and Machine Congtion (IHMC)",
+      "Institute for Human and Machine Cognition (IHMC)"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_20",
+    "keywords": [
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Telerobotics and Teleoperation",
+      "Optimization and Optimal Control"
+    ]
+  },
+  {
+    "id": "WI12.21",
+    "title": "Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting",
+    "authors": [
+      "Nicholas Adrian",
+      "Charles Khazoom",
+      "Shubham Singh",
+      "Steven Jens Jorgensen",
+      "Patrick M. Wensing"
+    ],
+    "affiliations": [
+      "University of Notre Dame",
+      "Apptronik",
+      "University of Texas at Austin"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_21",
+    "keywords": [
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Whole-Body Motion Planning and Control",
+      "Optimization and Optimal Control"
+    ]
+  },
+  {
+    "id": "WI12.22",
+    "title": "Design of a Progressive Tendon-Driven Robotic Finger with Position-Dependent Moment Arms Using an Inherently Controllable Tendon Routing Strategy",
+    "authors": [
+      "Anthony Barcio",
+      "David McDougall",
+      "Robert Ambrose"
+    ],
+    "affiliations": [
+      "TexasA&M University",
+      "Texas A&M University, College Station",
+      "Texas A&M University"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_22",
+    "keywords": [
+      "Multifingered Hands",
+      "Dexterous Manipulation",
+      "Tendon/Wire Mechanism"
+    ]
+  },
+  {
+    "id": "WI12.23",
+    "title": "PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits",
+    "authors": [
+      "Neel Adwani",
+      "Muhaiminul Islam Akash",
+      "Saffia Ouali",
+      "Ethan Liu",
+      "Cong Wang"
+    ],
+    "affiliations": [
+      "New Jersey Institute of Technology",
+      "Union County Magnet High School"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_23",
+    "keywords": [
+      "Multifingered Hands",
+      "Mechanism Design",
+      "Dexterous Manipulation"
+    ]
+  },
+  {
+    "id": "WI12.24",
+    "title": "CLASP: Cross-Manipulator Learning of Affordance from Scattered Partial Supervision",
+    "authors": [
+      "Mario Alberto Valdes Saucedo",
+      "Akash Patel",
+      "Aakash Singh Bais",
+      "Christoforos Kanellakis",
+      "George Nikolakopoulos"
+    ],
+    "affiliations": [
+      "Lulea University of Technology",
+      "Luleå University of Technology",
+      "Indian Institute of Science Education and Research Bhopal",
+      "Robotics and Artificial Intelligence Group"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_24",
+    "keywords": [
+      "Perception for Grasping and Manipulation",
+      "AI-Based Methods",
+      "Computer Vision for Automation"
+    ]
+  },
+  {
+    "id": "WI12.25",
+    "title": "EgoCatch: Prehensile Humanoid Catching of Diverse Thrown Objects from Egocentric Depth",
+    "authors": [
+      "Andaman Lekawat"
+    ],
+    "affiliations": [
+      "Independent Researcher"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_25",
+    "keywords": [
+      "Perception for Grasping and Manipulation",
+      "Humanoid Robot Systems",
+      "Sensorimotor Learning"
+    ]
+  },
+  {
+    "id": "WI12.26",
+    "title": "Trajectory and Variable Stiffness Generalization Via Passivity-Preserving Dynamic Movement Primitives for Human-Robot Co-Manipulation",
+    "authors": [
+      "Georgios Kassavetakis",
+      "Paris Oikonomou",
+      "Costas S. Tzafestas"
+    ],
+    "affiliations": [
+      "National Technical University of Athens",
+      "National Technical University of Athens (NTUA)",
+      "ICCS - Inst of Communication and Computer Systems"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_26",
+    "keywords": [
+      "Physical Human-Robot Interaction",
+      "Learning from Demonstration",
+      "Compliance and Impedance Control"
+    ]
+  },
+  {
+    "id": "WI12.27",
+    "title": "Open-Source Body-Powered Prosthesis with a Selective Gear-Based Clutch Mechanism for Switching Grasp Types",
+    "authors": [
+      "Evan Pacic",
+      "Remi Jones",
+      "Elijah Paiz",
+      "George Kontoudis"
+    ],
+    "affiliations": [
+      "Colorado School of Mines"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_27",
+    "keywords": [
+      "Prosthetics and Exoskeletons",
+      "Grippers and Other End-Effectors",
+      "Actuation and Joint Mechanisms"
+    ]
+  },
+  {
+    "id": "WI12.28",
+    "title": "Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing",
+    "authors": [
+      "Maciej Stępień",
+      "Constant Roux",
+      "Olivier Stasse"
+    ],
+    "affiliations": [
+      "LAAS CNRS",
+      "LAAS, CNRS"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_28",
+    "keywords": [
+      "Reinforcement Learning",
+      "Representation Learning",
+      "Body Balancing"
+    ]
+  },
+  {
+    "id": "WI12.29",
+    "title": "Safe Guided Falling As a Functional-Safety Reaction for Humanoid Robots: Fall-Direction Optimization on Safety-Rated Drive-Level Damping",
+    "authors": [
+      "Florian Weisshardt",
+      "Dieter Volpert",
+      "Tim Fröhlich",
+      "William Habib",
+      "Petr Lukin",
+      "Frank Jeschke",
+      "Varun Bharadwaj",
+      "Jauri Gofre",
+      "Abhilash Ingale",
+      "Florian Lapp",
+      "Roque Ballesteros"
+    ],
+    "affiliations": [
+      "Synapticon"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_29",
+    "keywords": [
+      "Robot Safety",
+      "Motion Control",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "WI12.30",
+    "title": "Learning Goal States from Natural Interaction for LLM-Based Robot Task Planning",
+    "authors": [
+      "Timo Birr",
+      "Marion Mayr",
+      "Juergen Becker",
+      "Tamim Asfour"
+    ],
+    "affiliations": [
+      "Karlsruhe Institute of Technology (KIT)",
+      "Karlsruher Institut Für Technologie",
+      "Karlsruhe Institute of Technology"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_30",
+    "keywords": [
+      "Task Planning",
+      "Learning from Experience",
+      "Continual Learning"
+    ]
+  },
+  {
+    "id": "WI12.31",
+    "title": "From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation Via Symbolic-Consistent Temporal Abstraction",
+    "authors": [
+      "Haoyi Zheng",
+      "Daniel Sliwowski",
+      "Dongheui Lee"
+    ],
+    "affiliations": [
+      "Vienna University of Technology (TU Wien)",
+      "TU Wien",
+      "Technische Universität Wien (TU Wien)"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_31",
+    "keywords": [
+      "Task Planning",
+      "Semantic Scene Understanding",
+      "AI-Enabled Robotics"
+    ]
+  },
+  {
+    "id": "WI12.32",
+    "title": "Balancing Holding Torque and Dynamic Performance: Air-Lubricated, Friction-Utilizing Shoulder Joint for PAM-Driven Humanoids",
+    "authors": [
+      "Haruka Uehara",
+      "Takumi Kawasetsu",
+      "Tomoko Hirayama",
+      "Koh Hosoda"
+    ],
+    "affiliations": [
+      "Kyoto University"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_32",
+    "keywords": [
+      "Actuation and Joint Mechanisms",
+      "Biologically-Inspired Robots",
+      "Soft Sensors and Actuators"
+    ]
+  },
+  {
+    "id": "WI12.33",
+    "title": "Whole-Body Planning for Humanoids Navigating Confined Spaces Via Self-Collision Avoidance References",
+    "authors": [
+      "Carlos Isaac Gonzalez Bolivar",
+      "Luis Sentis"
+    ],
+    "affiliations": [
+      "The University of Texas at Austin"
+    ],
+    "session": "Interactive 3",
+    "code": "WI12",
+    "date": "2026-12-09",
+    "time": "11:30–12:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi12_33",
+    "keywords": [
+      "Whole-Body Motion Planning and Control",
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Collision Avoidance"
+    ]
+  },
+  {
+    "id": "WI22.1",
+    "title": "Persuasive Humanoid Robot Recommendations through Message Framing, Explanation Transparency, and Anthropomorphic Interaction",
+    "authors": [
+      "Jian-Jie Zheng",
+      "Yu-Ling Yang",
+      "Shih-Yi Chien"
+    ],
+    "affiliations": [
+      "National Chengchi University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_01",
+    "keywords": [
+      "Acceptability and Trust",
+      "Design and Human Factors",
+      "Social HRI"
+    ]
+  },
+  {
+    "id": "WI22.2",
+    "title": "High Torque Density Motor–SMA Hybrid Actuator for Humanoid Elbow Joints",
+    "authors": [
+      "Yunsu Kang",
+      "Hyunuk Seo",
+      "Jeongae Bak",
+      "Hyun-Mok Jung",
+      "Jaeil Baek"
+    ],
+    "affiliations": [
+      "Korea Advanced Institute of Science and Technology (KAIST)",
+      "Korea Institute of Machinery and Materials",
+      "Korea Institute of Machinery & Materials"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_02",
+    "keywords": [
+      "Actuation and Joint Mechanisms",
+      "Humanoid Robot Systems",
+      "Soft Sensors and Actuators"
+    ]
+  },
+  {
+    "id": "WI22.4",
+    "title": "SAVIOR: State-Guided Augmented Verification for Iterative Observation Rollouts for Long-Horizon Video Generation in Robotic Manipulation",
+    "authors": [
+      "Duc Cuong Van",
+      "Dinh Dang Khoa Le",
+      "Kim Sen Tran",
+      "Hao Vuong",
+      "Anh-Tuan Nguyen",
+      "Pham Tuyen Le",
+      "Van-Truong Nguyen",
+      "Quan Nguyen",
+      "Kim Tien Ly"
+    ],
+    "affiliations": [
+      "VinMotion",
+      "The University of Technology Sydney",
+      "VinUniversity",
+      "University of Southern California",
+      "University of Oxford"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_04",
+    "keywords": [
+      "AI-Enabled Robotics",
+      "Agent-Based Systems",
+      "Manipulation Planning"
+    ]
+  },
+  {
+    "id": "WI22.5",
+    "title": "World Context Modeling and Semantic Level of Detail for Language Models in Robotics",
+    "authors": [
+      "David Neilan",
+      "Christopher Jenner",
+      "Ignacio Carlucho",
+      "Steven McDonagh",
+      "Adam Fleming",
+      "Maria Koskinopoulou"
+    ],
+    "affiliations": [
+      "Heriot Watt University",
+      "Heriot-Watt University",
+      "University of Edinburgh",
+      "Leonardo"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_05",
+    "keywords": [
+      "AI-Enabled Robotics",
+      "Agent-Based Systems",
+      "Task Planning"
+    ]
+  },
+  {
+    "id": "WI22.6",
+    "title": "ActivePose: Active 6D Object Pose Estimation and Tracking for Robotic Manipulation",
+    "authors": [
+      "Sheng Liu",
+      "Han Sun",
+      "Heng Zhang",
+      "HONGPENG CHEN",
+      "Arash Ajoudani",
+      "Yizhao Wang"
+    ],
+    "affiliations": [
+      "Karlsruhe Institute of Technology",
+      "Shanghai Jiao Tong University",
+      "Carnegie Mellon University",
+      "Hong Kong Polytechnic University",
+      "Istituto Italiano Di Tecnologia",
+      "The Hong Kong Polytechnic University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_06",
+    "keywords": [
+      "Dual Arm Manipulation",
+      "Manipulation Planning",
+      "Learning from Demonstration"
+    ]
+  },
+  {
+    "id": "WI22.7",
+    "title": "FACE-ACT: A Computational Framework for Generation of Human-Like Robot Facial Expressions",
+    "authors": [
+      "Moojan Ghafurian",
+      "Shiyao Zhang",
+      "Ankita Ghosh",
+      "Christopher Moniz"
+    ],
+    "affiliations": [
+      "University of Waterloo",
+      "ETH Zurich"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_07",
+    "keywords": [
+      "Gesture, Posture and Facial Expressions",
+      "Emotional Robotics",
+      "Modeling and Simulating Humans"
+    ]
+  },
+  {
+    "id": "WI22.8",
+    "title": "3DGesPolicy: Phoneme-Aware Holistic Co-Speech Gesture Generation Based on Diffusion Policy",
+    "authors": [
+      "Xuanmeng Sha",
+      "Liyun Zhang",
+      "Tomohiro Mashita",
+      "Naoya Chiba",
+      "Yuki Uranishi"
+    ],
+    "affiliations": [
+      "The University of Osaka",
+      "Osaka University",
+      "Osaka Electro-Communication University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_08",
+    "keywords": [
+      "Gesture, Posture and Facial Expressions",
+      "Human and Humanoid Motion Analysis and Synthesis",
+      "Modeling and Simulating Humans"
+    ]
+  },
+  {
+    "id": "WI22.9",
+    "title": "DEX-PHD: A Dexterous Portable Handheld Device for Multimodal Data Collection",
+    "authors": [
+      "Jooyoung Hong",
+      "Noboru Myers",
+      "Obin Kwon",
+      "Yixian Yang",
+      "Joohyung Kim"
+    ],
+    "affiliations": [
+      "University of Illinois at Urbana-Champaign",
+      "University of Illinois Urbana-Champaign",
+      "University of Illinois, Urbana-Champaign"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_09",
+    "keywords": [
+      "Hardware-Software Integration in Robotics",
+      "Dexterous Manipulation",
+      "Multifingered Hands"
+    ]
+  },
+  {
+    "id": "WI22.10",
+    "title": "CALM: Contact-Force-Aware Low-Impact Motion Optimization for Learning Safe Humanoid Falls",
+    "authors": [
+      "Chunzheng Wang",
+      "Haoran Chen",
+      "Aoqian Zhang",
+      "Jingyu Xie",
+      "Kehan Wen",
+      "Zixuan Zhuang",
+      "Annan Tang",
+      "Yulin Li",
+      "Yiyuan Zhang",
+      "Fan Shi"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "Sun Yat-Sen University",
+      "ETH Zurich",
+      "The Hong Kong University of Science and Technology",
+      "The University of Tokyo",
+      "Hong Kong University of Science and Technology(HKUST)"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_10",
+    "keywords": [
+      "Human and Humanoid Motion Analysis and Synthesis",
+      "Humanoid and Bipedal Locomotion",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "WI22.11",
+    "title": "Temporal Tactile Encoding and Compliance for Intent-Aware Robot-To-Human Bimanual Handover",
+    "authors": [
+      "Pasquale Marra",
+      "Stefano Berti",
+      "Gabriele Mario Caddeo",
+      "Lorenzo Natale"
+    ],
+    "affiliations": [
+      "Italian Institute of Technology",
+      "Istituto Italiano Di Tecnologia"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_11",
+    "keywords": [
+      "Human-Robot Collaboration",
+      "Force Control",
+      "Learning from Demonstration"
+    ]
+  },
+  {
+    "id": "WI22.12",
+    "title": "SKATER: Synthesized Kinematics for Advanced Traversing Efficiency on a Humanoid Robot Via Inline-Skate Swizzles",
+    "authors": [
+      "Junchi Gu",
+      "Feiyang Yuan",
+      "Weize Shi",
+      "Tianchen Huang",
+      "Haopeng Zhang",
+      "Xiaohu Zhang",
+      "Yu Wang",
+      "Wei Gao",
+      "Shiwu Zhang"
+    ],
+    "affiliations": [
+      "University of Science and Technology of China"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_12",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "WI22.13",
+    "title": "Reference-Free Humanoid Skateboarding Via Termination-Shaped Reinforcement Learning",
+    "authors": [
+      "Ganeshvar Soenessardien",
+      "Michael Przystupa",
+      "Kevin Sebastian Luck"
+    ],
+    "affiliations": [
+      "Vrije Universiteit Amsterdam",
+      "University of Alberta"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_13",
+    "keywords": [
+      "Humanoid and Bipedal Locomotion",
+      "Reinforcement Learning",
+      "Body Balancing"
+    ]
+  },
+  {
+    "id": "WI22.14",
+    "title": "Language-Guided Semantic Navigation and Diffusion-Based Whole-Body Planning for Bipedal Robots",
+    "authors": [
+      "Zihan Ye",
+      "Fu Chen",
+      "Rui Wan",
+      "Bo Zhou"
+    ],
+    "affiliations": [
+      "Southeast University",
+      "School of Automation, Southeast University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_14",
+    "keywords": [
+      "Humanoid Robot Systems",
+      "Whole-Body Motion Planning and Control",
+      "Semantic Scene Understanding"
+    ]
+  },
+  {
+    "id": "WI22.15",
+    "title": "Deployment-Context Conditioning and Release-State Shaping for Humanoid Basketball Dribbling",
+    "authors": [
+      "Mitsuki Morita",
+      "Takahiro Ito",
+      "Ryota Suwa",
+      "Takahiro Yamaguchi",
+      "Kai Inagaki",
+      "Masato Tsuru",
+      "Yuya Yasui",
+      "Takayoshi Tsujimoto"
+    ],
+    "affiliations": [
+      "Toyota Motor Corporation"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_15",
+    "keywords": [
+      "Learning from Demonstration",
+      "Reinforcement Learning",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "WI22.16",
+    "title": "Remember Where You Walk: Learning Spatial Memory for End-To-End Legged Robot Exploration",
+    "authors": [
+      "Leon Magnus",
+      "Nico Bohlinger",
+      "Jan Peters",
+      "Oleg Arenz"
+    ],
+    "affiliations": [
+      "Technische Universität Darmstadt",
+      "TU Darmstadt"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_16",
+    "keywords": [
+      "Legged Robots",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "WI22.17",
+    "title": "Body-Aware Semantic Topological Representation for Humanoid Robot Spatial Understanding",
+    "authors": [
+      "Feroz Fernando",
+      "Wei Zhu",
+      "Mitsuhiro Hayashibe"
+    ],
+    "affiliations": [
+      "Tohoku University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_17",
+    "keywords": [
+      "Mapping",
+      "Humanoid Robot Systems",
+      "Semantic Scene Understanding"
+    ]
+  },
+  {
+    "id": "WI22.18",
+    "title": "Lifelong Learning-Based MPC for Uncertain Multi-Task Manipulation",
+    "authors": [
+      "Dimitrios Rakovitis"
+    ],
+    "affiliations": [
+      "DFKI"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_18",
+    "keywords": [
+      "Model Learning for Control",
+      "Robust/Adaptive Control",
+      "Optimization and Optimal Control"
+    ]
+  },
+  {
+    "id": "WI22.19",
+    "title": "Contact Support Adaptation for Humanoid Control in the Operational Space Control Framework",
+    "authors": [
+      "William Chong",
+      "Oussama Khatib"
+    ],
+    "affiliations": [
+      "Stanford University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_19",
+    "keywords": [
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Humanoid Robot Systems",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "WI22.20",
+    "title": "An Object Dynamics Aware Whole-Body Multi-Contact Framework for Dynamic Manipulation of Large and Heavy Objects",
+    "authors": [
+      "Rajesh Subburaman",
+      "Olivier Stasse"
+    ],
+    "affiliations": [
+      "LAAS-CNRS",
+      "LAAS, CNRS"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_20",
+    "keywords": [
+      "Multi-Contact Whole-Body Motion Planning and Control",
+      "Optimization and Optimal Control",
+      "Force and Tactile Sensing"
+    ]
+  },
+  {
+    "id": "WI22.21",
+    "title": "HandelBot: Real-World Piano Playing Via Fast Adaptation of Dexterous Robot Policies",
+    "authors": [
+      "Amber Xie",
+      "Haozhi Qi",
+      "Dorsa Sadigh"
+    ],
+    "affiliations": [
+      "Stanford",
+      "UChicago",
+      "Stanford University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_21",
+    "keywords": [
+      "Multifingered Hands",
+      "Dexterous Manipulation",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "WI22.22",
+    "title": "A Low-Cost Transhumeral Powered Prosthesis with Body-Powered Inspired Synchronized Elbow-Hand Control",
+    "authors": [
+      "Vivian Li",
+      "Valerie Wingsee Cheang",
+      "Citlalli Esmeralda Acevedo-Adame",
+      "Clarisse Bayani",
+      "Isabella Bustamante Carreon",
+      "David Quintero"
+    ],
+    "affiliations": [
+      "San Francisco State University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_22",
+    "keywords": [
+      "Prosthetics and Exoskeletons",
+      "Wearable Robotics",
+      "Rehabilitation Robotics"
+    ]
+  },
+  {
+    "id": "WI22.23",
+    "title": "PAC-MAN: Perception-Aware CBF-RL for Whole-Body Safety in Humanoid Dodgeball",
+    "authors": [
+      "Lizhi Yang",
+      "Junheng Li",
+      "Aaron Ames"
+    ],
+    "affiliations": [
+      "California Institute of Technology"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_23",
+    "keywords": [
+      "Reinforcement Learning",
+      "Whole-Body Motion Planning and Control",
+      "Collision Avoidance"
+    ]
+  },
+  {
+    "id": "WI22.25",
+    "title": "OpenBelief-Nav: Evidence-Preserving Object Memory for Open-Vocabulary Language-Guided Navigation",
+    "authors": [
+      "Dinh Tuan Nguyen",
+      "Anh Dao",
+      "Nam Dang",
+      "Quan-Dung Pham",
+      "Pham Tuyen Le",
+      "Van-Truong Nguyen",
+      "Quan Nguyen"
+    ],
+    "affiliations": [
+      "VINMOTION",
+      "VinMotion",
+      "VinUniversity",
+      "University of Southern California"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_25",
+    "keywords": [
+      "Semantic Scene Understanding",
+      "Object Detection, Segmentation and Categorization",
+      "AI-Based Methods"
+    ]
+  },
+  {
+    "id": "WI22.26",
+    "title": "Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation",
+    "authors": [
+      "Emanuele Cuzzocrea",
+      "Giuseppina Iannotti",
+      "Luca Rossini",
+      "Arturo Laurenzi",
+      "Nikos Tsagarakis"
+    ],
+    "affiliations": [
+      "Italian Institute of Technology",
+      "Istituto Italiano Di Tecnologia"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_26",
+    "keywords": [
+      "Semantic Scene Understanding",
+      "Planning, Scheduling and Coordination",
+      "Failure Detection and Recovery"
+    ]
+  },
+  {
+    "id": "WI22.27",
+    "title": "Temporally Decoupled Touch-Responsive Humanoid Interaction with Interruptible Motion Execution",
+    "authors": [
+      "Taemoon Jeong",
+      "Junghyeon Ma",
+      "Chanwoo Kim",
+      "Junha Min",
+      "Yunseong Bang",
+      "Jeongeun Park",
+      "Sungjoon Choi",
+      "Kyungseo Park"
+    ],
+    "affiliations": [
+      "Korea University",
+      "Daegu Gyeongbuk Institute of Science and Technology",
+      "Georgia Institute of Technology",
+      "Daegu Gyeongbuk Institute of Science and Technology (DGIST)"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_27",
+    "keywords": [
+      "Touch in HRI",
+      "Physical Human-Robot Interaction",
+      "Multi-Modal Perception for HRI"
+    ]
+  },
+  {
+    "id": "WI22.28",
+    "title": "Collision-Aware Humanoid Whole-Body Control under Imperfect Tracking Targets",
+    "authors": [
+      "Mohitvishnu S. Gadde",
+      "Ashish Malik",
+      "Pranay Dugar",
+      "aayam shrestha",
+      "Li Fuxin",
+      "Alan Fern"
+    ],
+    "affiliations": [
+      "Oregon State University"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_28",
+    "keywords": [
+      "Whole-Body Motion Planning and Control",
+      "Collision Avoidance",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "WI22.29",
+    "title": "Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid",
+    "authors": [
+      "Rikuto Hidaka",
+      "Tsung-Yuan Chen",
+      "Kento Kawaharazuka"
+    ],
+    "affiliations": [
+      "The University of Tokyo"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_29",
+    "keywords": [
+      "Whole-Body Motion Planning and Control",
+      "Reinforcement Learning",
+      "Mobile Manipulation"
+    ]
+  },
+  {
+    "id": "WI22.30",
+    "title": "GlowTact: Simple and Compact Vision-Based Tactile Sensing with High Sensitivity and Spatial Resolution",
+    "authors": [
+      "Yuxiang Ma",
+      "Megha Tippur",
+      "Pengfei Ye",
+      "Sandra Q. Liu",
+      "Haonan Chen",
+      "Francis Richard Cottrell",
+      "Edward Adelson"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "HKUST",
+      "The AI Institute",
+      "Harvard University",
+      "MIT"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_30",
+    "keywords": [
+      "Force and Tactile Sensing",
+      "Mechanism Design",
+      "Perception for Grasping and Manipulation"
+    ]
+  },
+  {
+    "id": "WI22.31",
+    "title": "OSMO: Open-Source Tactile Glove for Human-To-Robot Skill Transfer",
+    "authors": [
+      "Jessica Yin",
+      "Haozhi Qi",
+      "Youngsun Wi",
+      "Sayantan Kundu",
+      "Mike Maroje Lambeta",
+      "William Yang",
+      "Changhao Wang",
+      "Tingfan Wu",
+      "Jitendra Malik",
+      "Tess Hellebrekers"
+    ],
+    "affiliations": [
+      "Meta",
+      "UChicago",
+      "University of Michigan",
+      "The University of Texas at Dallas",
+      "Facebook",
+      "University of Pennsylvania",
+      "Stanford University",
+      "Meta AI",
+      "UC Berkeley",
+      "Microsoft Research"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_31",
+    "keywords": [
+      "Force and Tactile Sensing",
+      "Dexterous Manipulation",
+      "Imitation Learning"
+    ]
+  },
+  {
+    "id": "WI22.32",
+    "title": "Controlling the Humanoid Robot H1-2 with a Simulated Biologically Plausible Network",
+    "authors": [
+      "Fatima Atwi",
+      "Constant Roux",
+      "Christian Bergaud",
+      "Olivier Stasse"
+    ],
+    "affiliations": [
+      "Ecole Centrale De Nantes",
+      "LAAS, CNRS"
+    ],
+    "session": "Interactive 4",
+    "code": "WI22",
+    "date": "2026-12-09",
+    "time": "13:30–14:30",
+    "room": "Grand Ballroom GH",
+    "type": "Interactive",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wi22_32",
+    "keywords": [
+      "Neurorobotics",
+      "Humanoid and Bipedal Locomotion",
+      "Bioinspired Robot Learning"
+    ]
+  },
+  {
+    "id": "WO21.1",
+    "title": "Robust by Co-Design: CAD-To-Control Evolutionary Optimization of Jet-Powered Humanoids",
+    "authors": [
+      "Punith Reddy Vanteddu",
+      "Davide Gorbani",
+      "Antonello Paolino",
+      "Giuseppe L'Erario",
+      "Hosameldin Awadalla Omer Mohamed",
+      "Fabio Bergonti",
+      "Daniele Pucci"
+    ],
+    "affiliations": [
+      "Generative Bionics",
+      "Italian Institute of Technology",
+      "Istituto Italiano Di Tecnologia"
+    ],
+    "session": "Oral 4",
+    "code": "WO21",
+    "date": "2026-12-09",
+    "time": "15:00–15:10",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo21_01",
+    "keywords": [
+      "Aerial Systems: Mechanics and Control",
+      "Humanoid Robot Systems",
+      "Humanoid and Bipedal Locomotion"
+    ]
+  },
+  {
+    "id": "WO21.2",
+    "title": "Multi-Touch and Bending Sensing Using Electrical Impedance Tomography for Robotics",
+    "authors": [
+      "Haofeng Chen",
+      "Bedrich Himmel",
+      "Bin Li",
+      "Xiaojie Wang",
+      "Matej Hoffmann"
+    ],
+    "affiliations": [
+      "Czech Technical University in Prague",
+      "FEE CTU in Prague",
+      "Hefei Institutes of Physical Science, Chinese Academy of Sciences",
+      "Chinese Academy of Sciences",
+      "Czech Technical University in Prague, Faculty of Electrical Engineering"
+    ],
+    "session": "Oral 4",
+    "code": "WO21",
+    "date": "2026-12-09",
+    "time": "15:10–15:20",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo21_02",
+    "keywords": [
+      "Force and Tactile Sensing",
+      "Soft Sensors and Actuators"
+    ]
+  },
+  {
+    "id": "WO21.3",
+    "title": "Humanoid Loco-Manipulation with a Pressure Washer: Force-Aware Pre-IK Residual Reinforcement Learning",
+    "authors": [
+      "BaekSeok KIM",
+      "Paul Y. Oh"
+    ],
+    "affiliations": [
+      "University of Nevada, Las Vegas",
+      "University of Nevada, Las Vegas (UNLV)"
+    ],
+    "session": "Oral 4",
+    "code": "WO21",
+    "date": "2026-12-09",
+    "time": "15:20–15:30",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo21_03",
+    "keywords": [
+      "Robotics in Hazardous Fields",
+      "Industrial Robots",
+      "Robotics and Automation in Construction"
+    ]
+  },
+  {
+    "id": "WO21.4",
+    "title": "Humanoid Whole-Body Badminton Via an Annealed Reinforcement Learning Curriculum",
+    "authors": [
+      "Chenhao Liu",
+      "Leyun Jiang",
+      "Ningyuan Tian",
+      "yibo wang",
+      "Jincheng Fu",
+      "kairan yao",
+      "Xiaoyu Ren"
+    ],
+    "affiliations": [
+      "Phybot Technology Co., Ltd, China"
+    ],
+    "session": "Oral 4",
+    "code": "WO21",
+    "date": "2026-12-09",
+    "time": "15:30–15:40",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo21_04",
+    "keywords": [
+      "Reinforcement Learning",
+      "Whole-Body Motion Planning and Control",
+      "Humanoid Robot Systems"
+    ]
+  },
+  {
+    "id": "WO21.5",
+    "title": "Can You Feel It? Object Representation Learning from Compliant In-Hand Exploration Using Geometric Priors",
+    "authors": [
+      "Antonia Hüfner",
+      "Helen Oleynikova",
+      "Lionel Ott",
+      "Roland Siegwart",
+      "Oliver Brock"
+    ],
+    "affiliations": [
+      "ETH Zurich",
+      "Technische Universität Berlin"
+    ],
+    "session": "Oral 4",
+    "code": "WO21",
+    "date": "2026-12-09",
+    "time": "15:40–15:50",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo21_05",
+    "keywords": [
+      "Modeling, Control, and Learning for Soft Robots",
+      "Soft Sensors and Actuators",
+      "Representation Learning"
+    ]
+  },
+  {
+    "id": "WO21.6",
+    "title": "Personality-Informed Human-Robot Interaction: A Framework to Investigate How Personality Traits Influence Robot-Aided Training",
+    "authors": [
+      "Alberto Garzás-Villar",
+      "Amy Bellitto",
+      "Alex van den Berg",
+      "Alexis Derumigny",
+      "Jane Murray Cramm",
+      "J. Micah Prendergast",
+      "Laura Marchal-Crespo"
+    ],
+    "affiliations": [
+      "TU Delft",
+      "Delft University of Technology",
+      "Erasmus University Rotterdam"
+    ],
+    "session": "Oral 4",
+    "code": "WO21",
+    "date": "2026-12-09",
+    "time": "15:50–16:00",
+    "room": "Mission City Ballroom",
+    "type": "Oral",
+    "url": "https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ContentListWeb_4.html#wo21_06",
+    "keywords": [
+      "Physical Human-Robot Interaction",
+      "Human Factors and Human-in-the-Loop",
+      "Haptics and Haptic Interfaces"
+    ]
+  }
+]
